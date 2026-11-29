@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aymenfurter-skills",
-  "description": "Skills for differential regression reviews, clean-room design reviews, draw.io diagrams, narrated pull request walkthroughs, simple before-and-after HTML diffs, mistake-proofing repositories, and UI design refinement.",
+  "description": "Skills for differential regression reviews, clean-room design reviews, draw.io diagrams, narrated pull request walkthroughs, simple before-and-after HTML diffs, mistake-proofing repositories, UI design refinement, and context-aware text refinement.",
   "version": "1.4.0",
   "author": {
     "name": "aymenfurter",
