@@ -4,15 +4,27 @@
     "name": "aymenfurter"
   },
   "metadata": {
-    "description": "Agent skills for regression reviews, design reviews, draw.io diagrams, pull request walkthroughs, simple HTML diffs, mistake-proofing repositories, UI design refinement, and context-aware text refinement.",
-    "version": "1.4.0"
+    "description": "Copilot skills and inline MCP Apps for design, development and review.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "aymenfurter-skills",
-      "source": ".",
-      "description": "Skills for differential regression reviews, clean-room design reviews, draw.io diagrams, narrated pull request walkthroughs, simple before-and-after HTML diffs, mistake-proofing repositories, UI design refinement, and context-aware text refinement.",
-      "version": "1.4.0"
+      "source": "plugins/aymenfurter-skills",
+      "description": "Clean-room design review, draw.io pitch and iteration, narrated PR walkthroughs, simple diffs and poka-yoke.",
+      "version": "2.0.0"
+    },
+    {
+      "name": "hill-climb",
+      "source": "plugins/hill-climb",
+      "description": "Improve UI, writing, draw.io diagrams and code with independent judges, an inline score ladder and workspace rollback.",
+      "version": "0.2.0"
+    },
+    {
+      "name": "regression-review",
+      "source": "plugins/regression-review",
+      "description": "Differential regression review (base vs PR with disposable E2E probes) with a live inline MCP App risk plan and result card.",
+      "version": "0.2.0"
     }
   ]
 }

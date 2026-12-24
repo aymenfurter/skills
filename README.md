@@ -1,20 +1,50 @@
 # Skills
 
-My reusable agent skills.
+One Copilot marketplace with three independently installable plugins.
 
-## Skills
+| Plugin | Contents |
+| --- | --- |
+| [Hill Climb](plugins/hill-climb/README.md) | Improve UI, text, code or draw.io diagrams with independent judges, a live score ladder and rollback. [Demo](docs/media/hill-climb.gif) |
+| [Regression Review](plugins/regression-review/README.md) | Compare base and PR behavior with temporary end-to-end tests. Follow the live risk plan and result card. [Demo](docs/media/regression-review.gif) |
+| [aymenfurter-skills](plugins/aymenfurter-skills/plugin.json) | Six skills that do not require an MCP server. |
+
+## Install
+
+Add `aymenfurter/skills` in Copilot's marketplace settings or use the CLI.
+Install only the plugins you need. For a local checkout, replace
+`aymenfurter/skills` with the absolute path to the repository root.
+
+```bash
+copilot plugin marketplace add aymenfurter/skills
+copilot plugin install hill-climb@aymenfurter-skills
+copilot plugin install regression-review@aymenfurter-skills
+copilot plugin install aymenfurter-skills@aymenfurter-skills
+```
+
+Both MCP Apps use Node.js 18 or later without npm dependencies. If available,
+enable **Settings > Experimental > Inline MCP Apps** in GitHub Copilot and
+restart the app to see the cards.
+
+**Upgrading:** Update the general plugin to version 2 and install the two
+MCP plugins separately. Remove older copies from `aymenfurter-mcp-apps` or
+standalone installations to avoid duplicate skills. Use `/hill-climb` instead
+of `/ui-hill-climb` or `/text-hill-climb`, and `/regression-review` instead
+of `/differential-regression-review`.
+
+For example, ask `/hill-climb system.drawio to reduce connector crossings`.
+This requires a PNG exporter such as draw.io Desktop and judges that can
+inspect images. The result includes editable source and a matching PNG.
+
+## General skills
 
 | Skill | Purpose |
 | --- | --- |
-| [Differential regression review](skills/differential-regression-review/SKILL.md) | Compare base and pull request behavior with temporary end-to-end tests. |
-| [Clean-room design review](skills/clean-room-design-review/SKILL.md) | Rebuild a pull request's required outcomes without its design, then compare both designs. |
-| [Draw.io pitch](skills/drawio-pitch/SKILL.md) | Research the subject and visual direction, then create a dense A5 diagram and PNG. |
-| [Draw.io iterate](skills/drawio-iterate/SKILL.md) | Complete at least four PNG review passes: an 800% diagram-code increase, then corrections only. |
-| [Narrated PR walkthrough](skills/narrated-pr-walkthrough/SKILL.md) | Create an animated HTML walkthrough by default, or a narrated MP4 video when requested. |
-| [Simple diff](skills/simple-diff/SKILL.md) | Show only key changes in a before-and-after HTML file, without test code or boilerplate, on a `#121213` background. |
-| [Poka-yoke](skills/poka-yoke/SKILL.md) | Find repeated agent mistakes and make them impossible through architecture, types, lint/hooks/CI, behavior tests, and verified evals. |
-| [UI hill climb](skills/ui-hill-climb/SKILL.md) | Improve a target UI through 10 variants, three independent model judges, and score-guided refinement. |
-| [Text hill climb](skills/text-hill-climb/SKILL.md) | Improve text through context-aware judging, multiple drafts, and score-guided refinement. |
+| [Clean-room design review](plugins/aymenfurter-skills/skills/clean-room-design-review/SKILL.md) | Rebuild a pull request's required outcomes without its design, then compare both designs. |
+| [Draw.io pitch](plugins/aymenfurter-skills/skills/drawio-pitch/SKILL.md) | Research the subject and visual direction, then create a dense A5 diagram and PNG. |
+| [Draw.io iterate](plugins/aymenfurter-skills/skills/drawio-iterate/SKILL.md) | Complete at least four PNG review passes: an 800% diagram-code increase, then corrections only. |
+| [Narrated PR walkthrough](plugins/aymenfurter-skills/skills/narrated-pr-walkthrough/SKILL.md) | Create an animated HTML walkthrough by default, or a narrated MP4 video when requested. |
+| [Simple diff](plugins/aymenfurter-skills/skills/simple-diff/SKILL.md) | Show only key changes in a before-and-after HTML file, without test code or boilerplate, on a `#121213` background. |
+| [Poka-yoke](plugins/aymenfurter-skills/skills/poka-yoke/SKILL.md) | Find repeated agent mistakes and make them impossible through architecture, types, lint/hooks/CI, behavior tests, and verified evals. |
 
 Use `drawio-pitch` for the initial proposal, then `drawio-iterate` to refine it.
 The skills do not prescribe a visual style or PNG export tool.
@@ -28,40 +58,12 @@ its instructions and the linked draw.io skills.
 Use `simple-diff` for a short HTML explanation instead of a full walkthrough.
 It uses a self-contained HTML template with syntax highlighting and no external libraries.
 
-## Install
-
-### Copilot marketplace
-
-In Copilot's plugin marketplace settings, add `aymenfurter/skills` as the
-source. Then install `aymenfurter-skills` from the `aymenfurter-skills`
-marketplace. The plugin includes all nine skills and their supporting files.
-
-From Copilot CLI:
-
-```bash
-copilot plugin marketplace add aymenfurter/skills
-copilot plugin install aymenfurter-skills@aymenfurter-skills
-```
-
-To use a local checkout before publication, run these commands from the
-repository root:
-
-```bash
-copilot plugin marketplace add .
-copilot plugin install aymenfurter-skills@aymenfurter-skills
-```
-
-The marketplace catalog is in
-[`.github/plugin/marketplace.json`](.github/plugin/marketplace.json).
-The root [`plugin.json`](plugin.json) uses the Agent Plugins 1.0 format.
-It loads each skill from an immediate subdirectory of `skills/`.
-
-### Individual skills
+### Individual general skills
 
 From a local checkout, use GitHub CLI 2.90.0 or later:
 
 ```bash
-gh skill install . --all \
+gh skill install ./plugins/aymenfurter-skills --all \
   --from-local --agent github-copilot --scope user
 ```
 
@@ -93,8 +95,10 @@ secondary connectors that are present in the Astra result.
 
 ## Source and license
 
-Differential regression review is copied unchanged from
+The [marketplace catalog](.github/plugin/marketplace.json) lists the plugins.
+The MCP Apps and demos came from
+[aymenfurter/mcp-apps at 6b3ab11](https://github.com/aymenfurter/mcp-apps/tree/6b3ab11dca8ab085757d44e0b44bb20229b7118d).
+Regression Review builds on
 [aymenfurter/differential-regression-review](https://github.com/aymenfurter/differential-regression-review/tree/d2304f1292473cd6708a61bbadffa36760f41ce7).
 
-[MIT License](LICENSE). Each skill directory also includes the license for
-standalone distribution.
+[MIT License](LICENSE).

@@ -1,0 +1,7 @@
+{
+	"name": "regression-review",
+	"description": "Differential regression review (base vs PR with disposable E2E probes) with a live inline MCP App risk plan and result card.",
+	"version": "0.2.0",
+	"skills": ["./skills/"],
+	"mcpServers": "./.mcp.json"
+}
