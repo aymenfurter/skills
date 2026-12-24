@@ -1,0 +1,7 @@
+{
+	"name": "hill-climb",
+	"description": "Improve UI, writing, draw.io diagrams and code with independent judges, an inline score ladder and workspace rollback.",
+	"version": "0.2.0",
+	"skills": ["./skills/"],
+	"mcpServers": "./.mcp.json"
+}
