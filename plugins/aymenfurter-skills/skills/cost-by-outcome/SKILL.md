@@ -1,6 +1,6 @@
 ---
-name: pr-costs
-description: /pr-costs reports Copilot AI Credits by topic, PR and repo.
+name: cost-by-outcome
+description: Use /cost-by-outcome to see which topics, pull requests and repositories used the most Copilot AI Credits.
 ---
 
 ## Approval

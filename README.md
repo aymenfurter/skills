@@ -29,7 +29,8 @@ restart the app to see the cards.
 MCP plugins separately. Remove older copies from `aymenfurter-mcp-apps` or
 standalone installations to avoid duplicate skills. Use `/hill-climb` instead
 of `/ui-hill-climb` or `/text-hill-climb`, and `/regression-review` instead
-of `/differential-regression-review`.
+of `/differential-regression-review`. In version 2.2, `/cost-by-outcome`
+replaces `/pr-costs`.
 
 For example, ask `/hill-climb system.drawio to reduce connector crossings`.
 This requires a PNG exporter such as draw.io Desktop and judges that can
@@ -43,7 +44,7 @@ inspect images. The result includes editable source and a matching PNG.
 | [Draw.io pitch](plugins/aymenfurter-skills/skills/drawio-pitch/SKILL.md) | Research the subject and visual direction, then create a dense A5 diagram and PNG. |
 | [Draw.io iterate](plugins/aymenfurter-skills/skills/drawio-iterate/SKILL.md) | Complete at least four PNG review passes: an 800% diagram-code increase, then corrections only. |
 | [Narrated PR walkthrough](plugins/aymenfurter-skills/skills/narrated-pr-walkthrough/SKILL.md) | Create an animated HTML walkthrough by default, or a narrated MP4 video when requested. |
-| [Pull request costs](plugins/aymenfurter-skills/skills/pr-costs/SKILL.md) | Use `/pr-costs` to see estimated AI Credits by topic and repository, plus the top 20 pull requests. Copilot Decisions can help classify the work. |
+| [Cost by outcome](plugins/aymenfurter-skills/skills/cost-by-outcome/SKILL.md) | Use `/cost-by-outcome` to see estimated AI Credits by topic and repository, plus the top 20 pull requests. Copilot Decisions can help classify the work. |
 | [Simple diff](plugins/aymenfurter-skills/skills/simple-diff/SKILL.md) | Show only key changes in a before-and-after HTML file, without test code or boilerplate, on a `#121213` background. |
 | [Poka-yoke](plugins/aymenfurter-skills/skills/poka-yoke/SKILL.md) | Find repeated agent mistakes and make them impossible through architecture, types, lint/hooks/CI, behavior tests, and verified evals. |
 
