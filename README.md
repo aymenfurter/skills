@@ -6,7 +6,7 @@ One Copilot marketplace with three independently installable plugins.
 | --- | --- |
 | [Hill Climb](plugins/hill-climb/README.md) | Improve UI, text, code or draw.io diagrams with independent judges, a live score ladder and rollback. [Demo](docs/media/hill-climb.gif) |
 | [Regression Review](plugins/regression-review/README.md) | Compare base and PR behavior with temporary end-to-end tests. Follow the live risk plan and result card. [Demo](docs/media/regression-review.gif) |
-| [aymenfurter-skills](plugins/aymenfurter-skills/plugin.json) | Six skills that do not require an MCP server. |
+| [aymenfurter-skills](plugins/aymenfurter-skills/plugin.json) | Seven skills that do not require an MCP server. |
 
 ## Install
 
@@ -43,6 +43,7 @@ inspect images. The result includes editable source and a matching PNG.
 | [Draw.io pitch](plugins/aymenfurter-skills/skills/drawio-pitch/SKILL.md) | Research the subject and visual direction, then create a dense A5 diagram and PNG. |
 | [Draw.io iterate](plugins/aymenfurter-skills/skills/drawio-iterate/SKILL.md) | Complete at least four PNG review passes: an 800% diagram-code increase, then corrections only. |
 | [Narrated PR walkthrough](plugins/aymenfurter-skills/skills/narrated-pr-walkthrough/SKILL.md) | Create an animated HTML walkthrough by default, or a narrated MP4 video when requested. |
+| [Pull request costs](plugins/aymenfurter-skills/skills/pr-costs/SKILL.md) | Use `/pr-costs` to see estimated AI Credits by topic and repository, plus the top 20 pull requests. Copilot Decisions can help classify the work. |
 | [Simple diff](plugins/aymenfurter-skills/skills/simple-diff/SKILL.md) | Show only key changes in a before-and-after HTML file, without test code or boilerplate, on a `#121213` background. |
 | [Poka-yoke](plugins/aymenfurter-skills/skills/poka-yoke/SKILL.md) | Find repeated agent mistakes and make them impossible through architecture, types, lint/hooks/CI, behavior tests, and verified evals. |
 

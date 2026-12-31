@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Copilot skills and inline MCP Apps for design, development and review.",
-    "version": "2.0.0"
+    "version": "2.1.0"
   },
   "plugins": [
     {
       "name": "aymenfurter-skills",
       "source": "plugins/aymenfurter-skills",
-      "description": "Clean-room design review, draw.io pitch and iteration, narrated PR walkthroughs, simple diffs and poka-yoke.",
-      "version": "2.0.0"
+      "description": "Clean-room design review, draw.io pitch and iteration, narrated PR walkthroughs, PR costs, simple diffs and poka-yoke.",
+      "version": "2.1.0"
     },
     {
       "name": "hill-climb",

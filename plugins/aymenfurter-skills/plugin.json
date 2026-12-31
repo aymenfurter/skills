@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "aymenfurter-skills",
-  "description": "Clean-room design review, draw.io pitch and iteration, narrated PR walkthroughs, simple diffs and poka-yoke.",
-  "version": "2.0.0",
+  "description": "Clean-room design review, draw.io pitch and iteration, narrated PR walkthroughs, PR costs, simple diffs and poka-yoke.",
+  "version": "2.1.0",
   "author": {
     "name": "aymenfurter",
     "url": "https://github.com/aymenfurter"
