@@ -44,7 +44,7 @@ inspect images. The result includes editable source and a matching PNG.
 | [Draw.io pitch](plugins/aymenfurter-skills/skills/drawio-pitch/SKILL.md) | Research the subject and visual direction, then create a dense A5 diagram and PNG. |
 | [Draw.io iterate](plugins/aymenfurter-skills/skills/drawio-iterate/SKILL.md) | Complete at least four PNG review passes: an 800% diagram-code increase, then corrections only. |
 | [Narrated PR walkthrough](plugins/aymenfurter-skills/skills/narrated-pr-walkthrough/SKILL.md) | Create an animated HTML walkthrough by default, or a narrated MP4 video when requested. |
-| [Cost by outcome](plugins/aymenfurter-skills/skills/cost-by-outcome/SKILL.md) | Use `/cost-by-outcome` to see estimated AI Credits by topic and repository, plus the top 20 pull requests. Copilot Decisions can help classify the work. |
+| [Cost by outcome](plugins/aymenfurter-skills/skills/cost-by-outcome/SKILL.md) | Use `/cost-by-outcome` to see estimated AI Credits by topic and repository, plus the top 20 pull requests. Copilot Decisions can help classify the work. [Chat report format](plugins/aymenfurter-skills/skills/cost-by-outcome/SKILL.md#report-template) |
 | [Simple diff](plugins/aymenfurter-skills/skills/simple-diff/SKILL.md) | Show only key changes in a before-and-after HTML file, without test code or boilerplate, on a `#121213` background. |
 | [Poka-yoke](plugins/aymenfurter-skills/skills/poka-yoke/SKILL.md) | Find repeated agent mistakes and make them impossible through architecture, types, lint/hooks/CI, behavior tests, and verified evals. |
 
